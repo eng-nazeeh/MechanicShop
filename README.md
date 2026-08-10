@@ -80,9 +80,7 @@ The system allows managers to manage customer accounts and their vehicles throug
 This feature centralizes customer and vehicle information, ensuring that every work order is associated with valid and traceable records.
 
 ### Problem It Solves
-It eliminates scattered customer records, invalid vehicle references, and inconsistent service history management. :contentReference[oaicite:3]{index=3}
-
----
+It eliminates scattered customer records, invalid vehicle references, and inconsistent service history management. 
 
 ## 2. Repair Task Catalog
 
@@ -99,7 +97,7 @@ The system includes a reusable repair task catalog that allows managers to defin
 Standardized repair tasks improve consistency, reduce duplication, and make cost and time estimation more predictable.
 
 ### Problem It Solves
-It solves the issue of manually redefining the same repair operations repeatedly and helps enforce standardized service procedures across the workshop. :contentReference[oaicite:4]{index=4}
+It solves the issue of manually redefining the same repair operations repeatedly and helps enforce standardized service procedures across the workshop.
 
 ---
 
